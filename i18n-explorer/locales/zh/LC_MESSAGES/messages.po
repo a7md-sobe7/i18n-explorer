@@ -1,0 +1,251 @@
+# zh translations
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+
+msgid "i18n & l10n Country Explorer"
+msgstr "i18n 与 l10n 国家探索器"
+
+msgid "Country Selector & Overview"
+msgstr "国家选择与概览"
+
+msgid "Date, Time & Calendar"
+msgstr "日期、时间和日历"
+
+msgid "Numbers, Currency & Units"
+msgstr "数字、货币和单位"
+
+msgid "Cultural Differences"
+msgstr "文化差异"
+
+msgid "Translation Demo"
+msgstr "翻译演示"
+
+msgid "Select a country"
+msgstr "选择国家"
+
+msgid "Locale Card"
+msgstr "Locale Card"
+
+msgid "Country"
+msgstr "国家"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "Script"
+msgstr "文字"
+
+msgid "Direction"
+msgstr "方向"
+
+msgid "Calendar"
+msgstr "日历"
+
+msgid "Timezone"
+msgstr "时区"
+
+msgid "Current Local Time"
+msgstr "当前本地时间"
+
+msgid "Locale Code"
+msgstr "区域代码"
+
+msgid "Text Direction"
+msgstr "文本方向"
+
+msgid "Full Date"
+msgstr "完整日期"
+
+msgid "Short Date"
+msgstr "短日期"
+
+msgid "Time"
+msgstr "时间"
+
+msgid "First Day of Week"
+msgstr "每周第一天"
+
+msgid "Month Names"
+msgstr "月份名称"
+
+msgid "Day Names"
+msgstr "星期名称"
+
+msgid "Calendar Systems"
+msgstr "日历系统"
+
+msgid "Pick a date"
+msgstr "选择日期"
+
+msgid "Large Number"
+msgstr "大数字"
+
+msgid "Currency"
+msgstr "货币"
+
+msgid "Percentage"
+msgstr "百分比"
+
+msgid "Decimal Separator"
+msgstr "小数分隔符"
+
+msgid "Thousands Separator"
+msgstr "千位分隔符"
+
+msgid "Currency Symbol"
+msgstr "货币符号"
+
+msgid "Numeral System"
+msgstr "数字系统"
+
+msgid "Western Arabic"
+msgstr "Western Arabic"
+
+msgid "Arabic-Indic"
+msgstr "Arabic-Indic"
+
+msgid "Unit Differences"
+msgstr "单位差异"
+
+msgid "Temperature"
+msgstr "温度"
+
+msgid "Distance"
+msgstr "距离"
+
+msgid "Weight"
+msgstr "重量"
+
+msgid "Paper Size"
+msgstr "纸张大小"
+
+msgid "Voltage"
+msgstr "电压"
+
+msgid "Plug Type"
+msgstr "插头类型"
+
+msgid "Driving Side"
+msgstr "驾驶方向"
+
+msgid "Greeting"
+msgstr "问候"
+
+msgid "Formal Greeting"
+msgstr "正式问候"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "No"
+msgstr "否"
+
+msgid "Name Order"
+msgstr "姓名顺序"
+
+msgid "Address Format"
+msgstr "地址格式"
+
+msgid "Phone Format"
+msgstr "电话格式"
+
+msgid "Working Days"
+msgstr "工作日"
+
+msgid "Weekend"
+msgstr "周末"
+
+msgid "Notes"
+msgstr "备注"
+
+msgid "Symbols & Taboos"
+msgstr "符号与禁忌"
+
+msgid "Color Meanings"
+msgstr "颜色含义"
+
+msgid "Selected Country"
+msgstr "所选国家"
+
+msgid "Selected Language"
+msgstr "所选语言"
+
+msgid "Your Country"
+msgstr "你的国家"
+
+msgid "Computed Hash"
+msgstr "Computed Hash"
+
+msgid "Verify Integrity"
+msgstr "Verify Integrity"
+
+msgid "Compare Files"
+msgstr "Compare Files"
+
+msgid "Valid"
+msgstr "Valid"
+
+msgid "Invalid"
+msgstr "Invalid"
+
+msgid "Home"
+msgstr "主页"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Submit"
+msgstr "提交"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Loading..."
+msgstr "正在加载..."
+
+msgid "Error occurred"
+msgstr "发生错误"
+
+msgid "Welcome"
+msgstr "欢迎"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "Profile"
+msgstr "个人资料"
+
+msgid "Logout"
+msgstr "退出登录"
+
+msgid "Save changes"
+msgstr "保存更改"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Confirm"
+msgstr "确认"
+
+msgid "Date"
+msgstr "日期"
+
+msgid "Price"
+msgstr "价格"
+
+msgid "Try it yourself"
+msgstr "自己试试"
+
+msgid "English text"
+msgstr "英文文本"
+
+msgid "Translated text"
+msgstr "翻译文本"
+
+msgid "No translation found for this exact sentence. Gettext returns the original text."
+msgstr "No translation found for this exact sentence. Gettext returns the original text."
+
+msgid "Show .po file structure"
+msgstr "显示 .po 文件结构"

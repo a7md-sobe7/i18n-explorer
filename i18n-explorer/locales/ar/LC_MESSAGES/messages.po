@@ -1,0 +1,251 @@
+# ar translations
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+
+msgid "i18n & l10n Country Explorer"
+msgstr "مستكشف الدول والتدويل والتوطين"
+
+msgid "Country Selector & Overview"
+msgstr "اختيار الدولة ونظرة عامة"
+
+msgid "Date, Time & Calendar"
+msgstr "التاريخ والوقت والتقويم"
+
+msgid "Numbers, Currency & Units"
+msgstr "الأرقام والعملة والوحدات"
+
+msgid "Cultural Differences"
+msgstr "الاختلافات الثقافية"
+
+msgid "Translation Demo"
+msgstr "عرض الترجمة"
+
+msgid "Select a country"
+msgstr "اختر دولة"
+
+msgid "Locale Card"
+msgstr "بطاقة اللغة والمنطقة"
+
+msgid "Country"
+msgstr "الدولة"
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "Script"
+msgstr "نظام الكتابة"
+
+msgid "Direction"
+msgstr "الاتجاه"
+
+msgid "Calendar"
+msgstr "التقويم"
+
+msgid "Timezone"
+msgstr "المنطقة الزمنية"
+
+msgid "Current Local Time"
+msgstr "الوقت المحلي الحالي"
+
+msgid "Locale Code"
+msgstr "رمز اللغة والمنطقة"
+
+msgid "Text Direction"
+msgstr "اتجاه النص"
+
+msgid "Full Date"
+msgstr "التاريخ الكامل"
+
+msgid "Short Date"
+msgstr "التاريخ المختصر"
+
+msgid "Time"
+msgstr "الوقت"
+
+msgid "First Day of Week"
+msgstr "أول يوم في الأسبوع"
+
+msgid "Month Names"
+msgstr "أسماء الشهور"
+
+msgid "Day Names"
+msgstr "أسماء الأيام"
+
+msgid "Calendar Systems"
+msgstr "أنظمة التقويم"
+
+msgid "Pick a date"
+msgstr "اختر تاريخاً"
+
+msgid "Large Number"
+msgstr "رقم كبير"
+
+msgid "Currency"
+msgstr "العملة"
+
+msgid "Percentage"
+msgstr "النسبة المئوية"
+
+msgid "Decimal Separator"
+msgstr "فاصل الكسور"
+
+msgid "Thousands Separator"
+msgstr "فاصل الآلاف"
+
+msgid "Currency Symbol"
+msgstr "رمز العملة"
+
+msgid "Numeral System"
+msgstr "نظام الأرقام"
+
+msgid "Western Arabic"
+msgstr "الأرقام الغربية"
+
+msgid "Arabic-Indic"
+msgstr "الأرقام العربية الهندية"
+
+msgid "Unit Differences"
+msgstr "اختلافات الوحدات"
+
+msgid "Temperature"
+msgstr "درجة الحرارة"
+
+msgid "Distance"
+msgstr "المسافة"
+
+msgid "Weight"
+msgstr "الوزن"
+
+msgid "Paper Size"
+msgstr "حجم الورق"
+
+msgid "Voltage"
+msgstr "الجهد الكهربائي"
+
+msgid "Plug Type"
+msgstr "نوع القابس"
+
+msgid "Driving Side"
+msgstr "جانب القيادة"
+
+msgid "Greeting"
+msgstr "تحية"
+
+msgid "Formal Greeting"
+msgstr "تحية رسمية"
+
+msgid "Yes"
+msgstr "نعم"
+
+msgid "No"
+msgstr "لا"
+
+msgid "Name Order"
+msgstr "ترتيب الاسم"
+
+msgid "Address Format"
+msgstr "تنسيق العنوان"
+
+msgid "Phone Format"
+msgstr "تنسيق الهاتف"
+
+msgid "Working Days"
+msgstr "أيام العمل"
+
+msgid "Weekend"
+msgstr "عطلة نهاية الأسبوع"
+
+msgid "Notes"
+msgstr "ملاحظات"
+
+msgid "Symbols & Taboos"
+msgstr "الرموز والمحظورات"
+
+msgid "Color Meanings"
+msgstr "معاني الألوان"
+
+msgid "Selected Country"
+msgstr "الدولة المختارة"
+
+msgid "Selected Language"
+msgstr "اللغة المختارة"
+
+msgid "Your Country"
+msgstr "دولتك"
+
+msgid "Computed Hash"
+msgstr "بصمة محسوبة"
+
+msgid "Verify Integrity"
+msgstr "تحقق من السلامة"
+
+msgid "Compare Files"
+msgstr "قارن الملفات"
+
+msgid "Valid"
+msgstr "صالح"
+
+msgid "Invalid"
+msgstr "غير صالح"
+
+msgid "Home"
+msgstr "الرئيسية"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Submit"
+msgstr "إرسال"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Loading..."
+msgstr "جارٍ التحميل..."
+
+msgid "Error occurred"
+msgstr "حدث خطأ"
+
+msgid "Welcome"
+msgstr "أهلاً وسهلاً"
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Profile"
+msgstr "الملف الشخصي"
+
+msgid "Logout"
+msgstr "تسجيل الخروج"
+
+msgid "Save changes"
+msgstr "حفظ التغييرات"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Confirm"
+msgstr "تأكيد"
+
+msgid "Date"
+msgstr "التاريخ"
+
+msgid "Price"
+msgstr "السعر"
+
+msgid "Try it yourself"
+msgstr "جرب بنفسك"
+
+msgid "English text"
+msgstr "النص الإنجليزي"
+
+msgid "Translated text"
+msgstr "النص المترجم"
+
+msgid "No translation found for this exact sentence. Gettext returns the original text."
+msgstr "لم يتم العثور على ترجمة لهذه الجملة بالضبط. يعيد gettext النص الأصلي."
+
+msgid "Show .po file structure"
+msgstr "اعرض بنية ملف .po"

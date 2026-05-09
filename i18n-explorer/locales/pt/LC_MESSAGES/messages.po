@@ -1,0 +1,251 @@
+# pt translations
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pt\n"
+
+msgid "i18n & l10n Country Explorer"
+msgstr "Explorador de Países i18n e l10n"
+
+msgid "Country Selector & Overview"
+msgstr "Seletor de país e visão geral"
+
+msgid "Date, Time & Calendar"
+msgstr "Data, hora e calendário"
+
+msgid "Numbers, Currency & Units"
+msgstr "Números, moeda e unidades"
+
+msgid "Cultural Differences"
+msgstr "Diferenças culturais"
+
+msgid "Translation Demo"
+msgstr "Demonstração de tradução"
+
+msgid "Select a country"
+msgstr "Selecione um país"
+
+msgid "Locale Card"
+msgstr "Locale Card"
+
+msgid "Country"
+msgstr "País"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Script"
+msgstr "Escrita"
+
+msgid "Direction"
+msgstr "Direção"
+
+msgid "Calendar"
+msgstr "Calendário"
+
+msgid "Timezone"
+msgstr "Fuso horário"
+
+msgid "Current Local Time"
+msgstr "Hora local atual"
+
+msgid "Locale Code"
+msgstr "Código de localidade"
+
+msgid "Text Direction"
+msgstr "Text Direction"
+
+msgid "Full Date"
+msgstr "Full Date"
+
+msgid "Short Date"
+msgstr "Short Date"
+
+msgid "Time"
+msgstr "Time"
+
+msgid "First Day of Week"
+msgstr "First Day of Week"
+
+msgid "Month Names"
+msgstr "Month Names"
+
+msgid "Day Names"
+msgstr "Day Names"
+
+msgid "Calendar Systems"
+msgstr "Calendar Systems"
+
+msgid "Pick a date"
+msgstr "Pick a date"
+
+msgid "Large Number"
+msgstr "Large Number"
+
+msgid "Currency"
+msgstr "Currency"
+
+msgid "Percentage"
+msgstr "Percentage"
+
+msgid "Decimal Separator"
+msgstr "Decimal Separator"
+
+msgid "Thousands Separator"
+msgstr "Thousands Separator"
+
+msgid "Currency Symbol"
+msgstr "Currency Symbol"
+
+msgid "Numeral System"
+msgstr "Numeral System"
+
+msgid "Western Arabic"
+msgstr "Western Arabic"
+
+msgid "Arabic-Indic"
+msgstr "Arabic-Indic"
+
+msgid "Unit Differences"
+msgstr "Unit Differences"
+
+msgid "Temperature"
+msgstr "Temperature"
+
+msgid "Distance"
+msgstr "Distance"
+
+msgid "Weight"
+msgstr "Weight"
+
+msgid "Paper Size"
+msgstr "Paper Size"
+
+msgid "Voltage"
+msgstr "Voltage"
+
+msgid "Plug Type"
+msgstr "Plug Type"
+
+msgid "Driving Side"
+msgstr "Driving Side"
+
+msgid "Greeting"
+msgstr "Greeting"
+
+msgid "Formal Greeting"
+msgstr "Formal Greeting"
+
+msgid "Yes"
+msgstr "Yes"
+
+msgid "No"
+msgstr "No"
+
+msgid "Name Order"
+msgstr "Name Order"
+
+msgid "Address Format"
+msgstr "Address Format"
+
+msgid "Phone Format"
+msgstr "Phone Format"
+
+msgid "Working Days"
+msgstr "Working Days"
+
+msgid "Weekend"
+msgstr "Weekend"
+
+msgid "Notes"
+msgstr "Notes"
+
+msgid "Symbols & Taboos"
+msgstr "Symbols & Taboos"
+
+msgid "Color Meanings"
+msgstr "Color Meanings"
+
+msgid "Selected Country"
+msgstr "Selected Country"
+
+msgid "Selected Language"
+msgstr "Selected Language"
+
+msgid "Your Country"
+msgstr "Your Country"
+
+msgid "Computed Hash"
+msgstr "Computed Hash"
+
+msgid "Verify Integrity"
+msgstr "Verify Integrity"
+
+msgid "Compare Files"
+msgstr "Compare Files"
+
+msgid "Valid"
+msgstr "Valid"
+
+msgid "Invalid"
+msgstr "Invalid"
+
+msgid "Home"
+msgstr "Início"
+
+msgid "Settings"
+msgstr "Configurações"
+
+msgid "Submit"
+msgstr "Enviar"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Loading..."
+msgstr "Carregando..."
+
+msgid "Error occurred"
+msgstr "Ocorreu um erro"
+
+msgid "Welcome"
+msgstr "Bem-vindo"
+
+msgid "Search"
+msgstr "Pesquisar"
+
+msgid "Profile"
+msgstr "Perfil"
+
+msgid "Logout"
+msgstr "Sair"
+
+msgid "Save changes"
+msgstr "Salvar alterações"
+
+msgid "Delete"
+msgstr "Excluir"
+
+msgid "Confirm"
+msgstr "Confirmar"
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Price"
+msgstr "Preço"
+
+msgid "Try it yourself"
+msgstr "Experimente"
+
+msgid "English text"
+msgstr "Texto em inglês"
+
+msgid "Translated text"
+msgstr "Texto traduzido"
+
+msgid "No translation found for this exact sentence. Gettext returns the original text."
+msgstr "No translation found for this exact sentence. Gettext returns the original text."
+
+msgid "Show .po file structure"
+msgstr "Show .po file structure"

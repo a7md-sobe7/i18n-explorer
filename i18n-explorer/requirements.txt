@@ -1,0 +1,6 @@
+streamlit>=1.35.0
+babel>=2.14.0
+pytz>=2024.1
+pycountry>=23.12.11
+hijri-converter>=2.3.1
+jdatetime>=4.1.1

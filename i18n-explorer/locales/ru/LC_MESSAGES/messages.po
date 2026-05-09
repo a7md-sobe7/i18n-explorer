@@ -1,0 +1,251 @@
+# ru translations
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+
+msgid "i18n & l10n Country Explorer"
+msgstr "Проводник стран i18n и l10n"
+
+msgid "Country Selector & Overview"
+msgstr "Выбор страны и обзор"
+
+msgid "Date, Time & Calendar"
+msgstr "Дата, время и календарь"
+
+msgid "Numbers, Currency & Units"
+msgstr "Числа, валюта и единицы"
+
+msgid "Cultural Differences"
+msgstr "Культурные различия"
+
+msgid "Translation Demo"
+msgstr "Демонстрация перевода"
+
+msgid "Select a country"
+msgstr "Выберите страну"
+
+msgid "Locale Card"
+msgstr "Locale Card"
+
+msgid "Country"
+msgstr "Страна"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Script"
+msgstr "Письменность"
+
+msgid "Direction"
+msgstr "Направление"
+
+msgid "Calendar"
+msgstr "Календарь"
+
+msgid "Timezone"
+msgstr "Часовой пояс"
+
+msgid "Current Local Time"
+msgstr "Текущее местное время"
+
+msgid "Locale Code"
+msgstr "Код локали"
+
+msgid "Text Direction"
+msgstr "Text Direction"
+
+msgid "Full Date"
+msgstr "Full Date"
+
+msgid "Short Date"
+msgstr "Short Date"
+
+msgid "Time"
+msgstr "Time"
+
+msgid "First Day of Week"
+msgstr "First Day of Week"
+
+msgid "Month Names"
+msgstr "Month Names"
+
+msgid "Day Names"
+msgstr "Day Names"
+
+msgid "Calendar Systems"
+msgstr "Calendar Systems"
+
+msgid "Pick a date"
+msgstr "Pick a date"
+
+msgid "Large Number"
+msgstr "Large Number"
+
+msgid "Currency"
+msgstr "Currency"
+
+msgid "Percentage"
+msgstr "Percentage"
+
+msgid "Decimal Separator"
+msgstr "Decimal Separator"
+
+msgid "Thousands Separator"
+msgstr "Thousands Separator"
+
+msgid "Currency Symbol"
+msgstr "Currency Symbol"
+
+msgid "Numeral System"
+msgstr "Numeral System"
+
+msgid "Western Arabic"
+msgstr "Western Arabic"
+
+msgid "Arabic-Indic"
+msgstr "Arabic-Indic"
+
+msgid "Unit Differences"
+msgstr "Unit Differences"
+
+msgid "Temperature"
+msgstr "Temperature"
+
+msgid "Distance"
+msgstr "Distance"
+
+msgid "Weight"
+msgstr "Weight"
+
+msgid "Paper Size"
+msgstr "Paper Size"
+
+msgid "Voltage"
+msgstr "Voltage"
+
+msgid "Plug Type"
+msgstr "Plug Type"
+
+msgid "Driving Side"
+msgstr "Driving Side"
+
+msgid "Greeting"
+msgstr "Greeting"
+
+msgid "Formal Greeting"
+msgstr "Formal Greeting"
+
+msgid "Yes"
+msgstr "Yes"
+
+msgid "No"
+msgstr "No"
+
+msgid "Name Order"
+msgstr "Name Order"
+
+msgid "Address Format"
+msgstr "Address Format"
+
+msgid "Phone Format"
+msgstr "Phone Format"
+
+msgid "Working Days"
+msgstr "Working Days"
+
+msgid "Weekend"
+msgstr "Weekend"
+
+msgid "Notes"
+msgstr "Notes"
+
+msgid "Symbols & Taboos"
+msgstr "Symbols & Taboos"
+
+msgid "Color Meanings"
+msgstr "Color Meanings"
+
+msgid "Selected Country"
+msgstr "Selected Country"
+
+msgid "Selected Language"
+msgstr "Selected Language"
+
+msgid "Your Country"
+msgstr "Your Country"
+
+msgid "Computed Hash"
+msgstr "Computed Hash"
+
+msgid "Verify Integrity"
+msgstr "Verify Integrity"
+
+msgid "Compare Files"
+msgstr "Compare Files"
+
+msgid "Valid"
+msgstr "Valid"
+
+msgid "Invalid"
+msgstr "Invalid"
+
+msgid "Home"
+msgstr "Главная"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Submit"
+msgstr "Отправить"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Loading..."
+msgstr "Загрузка..."
+
+msgid "Error occurred"
+msgstr "Произошла ошибка"
+
+msgid "Welcome"
+msgstr "Добро пожаловать"
+
+msgid "Search"
+msgstr "Поиск"
+
+msgid "Profile"
+msgstr "Профиль"
+
+msgid "Logout"
+msgstr "Выйти"
+
+msgid "Save changes"
+msgstr "Сохранить изменения"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Confirm"
+msgstr "Подтвердить"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Price"
+msgstr "Цена"
+
+msgid "Try it yourself"
+msgstr "Попробуйте сами"
+
+msgid "English text"
+msgstr "Английский текст"
+
+msgid "Translated text"
+msgstr "Переведенный текст"
+
+msgid "No translation found for this exact sentence. Gettext returns the original text."
+msgstr "No translation found for this exact sentence. Gettext returns the original text."
+
+msgid "Show .po file structure"
+msgstr "Show .po file structure"

@@ -1,0 +1,251 @@
+# fr translations
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr\n"
+
+msgid "i18n & l10n Country Explorer"
+msgstr "Explorateur de pays i18n et l10n"
+
+msgid "Country Selector & Overview"
+msgstr "Sélecteur de pays et aperçu"
+
+msgid "Date, Time & Calendar"
+msgstr "Date, heure et calendrier"
+
+msgid "Numbers, Currency & Units"
+msgstr "Nombres, devise et unités"
+
+msgid "Cultural Differences"
+msgstr "Différences culturelles"
+
+msgid "Translation Demo"
+msgstr "Démonstration de traduction"
+
+msgid "Select a country"
+msgstr "Sélectionnez un pays"
+
+msgid "Locale Card"
+msgstr "Locale Card"
+
+msgid "Country"
+msgstr "Pays"
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Script"
+msgstr "Écriture"
+
+msgid "Direction"
+msgstr "Direction"
+
+msgid "Calendar"
+msgstr "Calendrier"
+
+msgid "Timezone"
+msgstr "Fuseau horaire"
+
+msgid "Current Local Time"
+msgstr "Heure locale actuelle"
+
+msgid "Locale Code"
+msgstr "Code régional"
+
+msgid "Text Direction"
+msgstr "Direction du texte"
+
+msgid "Full Date"
+msgstr "Date complète"
+
+msgid "Short Date"
+msgstr "Date courte"
+
+msgid "Time"
+msgstr "Heure"
+
+msgid "First Day of Week"
+msgstr "Premier jour de la semaine"
+
+msgid "Month Names"
+msgstr "Noms des mois"
+
+msgid "Day Names"
+msgstr "Noms des jours"
+
+msgid "Calendar Systems"
+msgstr "Systèmes de calendrier"
+
+msgid "Pick a date"
+msgstr "Choisir une date"
+
+msgid "Large Number"
+msgstr "Grand nombre"
+
+msgid "Currency"
+msgstr "Devise"
+
+msgid "Percentage"
+msgstr "Pourcentage"
+
+msgid "Decimal Separator"
+msgstr "Séparateur décimal"
+
+msgid "Thousands Separator"
+msgstr "Séparateur des milliers"
+
+msgid "Currency Symbol"
+msgstr "Symbole monétaire"
+
+msgid "Numeral System"
+msgstr "Système numérique"
+
+msgid "Western Arabic"
+msgstr "Western Arabic"
+
+msgid "Arabic-Indic"
+msgstr "Arabic-Indic"
+
+msgid "Unit Differences"
+msgstr "Différences d’unités"
+
+msgid "Temperature"
+msgstr "Température"
+
+msgid "Distance"
+msgstr "Distance"
+
+msgid "Weight"
+msgstr "Poids"
+
+msgid "Paper Size"
+msgstr "Format du papier"
+
+msgid "Voltage"
+msgstr "Tension"
+
+msgid "Plug Type"
+msgstr "Type de prise"
+
+msgid "Driving Side"
+msgstr "Côté de conduite"
+
+msgid "Greeting"
+msgstr "Salutation"
+
+msgid "Formal Greeting"
+msgstr "Salutation formelle"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Name Order"
+msgstr "Ordre du nom"
+
+msgid "Address Format"
+msgstr "Format d’adresse"
+
+msgid "Phone Format"
+msgstr "Format de téléphone"
+
+msgid "Working Days"
+msgstr "Jours ouvrés"
+
+msgid "Weekend"
+msgstr "Week-end"
+
+msgid "Notes"
+msgstr "Notes"
+
+msgid "Symbols & Taboos"
+msgstr "Symboles et tabous"
+
+msgid "Color Meanings"
+msgstr "Signification des couleurs"
+
+msgid "Selected Country"
+msgstr "Pays sélectionné"
+
+msgid "Selected Language"
+msgstr "Langue sélectionnée"
+
+msgid "Your Country"
+msgstr "Votre pays"
+
+msgid "Computed Hash"
+msgstr "Computed Hash"
+
+msgid "Verify Integrity"
+msgstr "Verify Integrity"
+
+msgid "Compare Files"
+msgstr "Compare Files"
+
+msgid "Valid"
+msgstr "Valid"
+
+msgid "Invalid"
+msgstr "Invalid"
+
+msgid "Home"
+msgstr "Accueil"
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "Submit"
+msgstr "Envoyer"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Loading..."
+msgstr "Chargement..."
+
+msgid "Error occurred"
+msgstr "Une erreur est survenue"
+
+msgid "Welcome"
+msgstr "Bienvenue"
+
+msgid "Search"
+msgstr "Rechercher"
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "Logout"
+msgstr "Déconnexion"
+
+msgid "Save changes"
+msgstr "Enregistrer les modifications"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Confirm"
+msgstr "Confirmer"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Price"
+msgstr "Prix"
+
+msgid "Try it yourself"
+msgstr "Essayez vous-même"
+
+msgid "English text"
+msgstr "Texte anglais"
+
+msgid "Translated text"
+msgstr "Texte traduit"
+
+msgid "No translation found for this exact sentence. Gettext returns the original text."
+msgstr "No translation found for this exact sentence. Gettext returns the original text."
+
+msgid "Show .po file structure"
+msgstr "Afficher la structure du fichier .po"

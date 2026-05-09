@@ -1,0 +1,251 @@
+# fa translations
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+
+msgid "i18n & l10n Country Explorer"
+msgstr "کاوشگر کشورها برای i18n و l10n"
+
+msgid "Country Selector & Overview"
+msgstr "انتخاب کشور و نمای کلی"
+
+msgid "Date, Time & Calendar"
+msgstr "تاریخ، زمان و تقویم"
+
+msgid "Numbers, Currency & Units"
+msgstr "اعداد، ارز و واحدها"
+
+msgid "Cultural Differences"
+msgstr "تفاوت‌های فرهنگی"
+
+msgid "Translation Demo"
+msgstr "نمایش ترجمه"
+
+msgid "Select a country"
+msgstr "یک کشور انتخاب کنید"
+
+msgid "Locale Card"
+msgstr "Locale Card"
+
+msgid "Country"
+msgstr "کشور"
+
+msgid "Language"
+msgstr "زبان"
+
+msgid "Script"
+msgstr "خط"
+
+msgid "Direction"
+msgstr "جهت"
+
+msgid "Calendar"
+msgstr "تقویم"
+
+msgid "Timezone"
+msgstr "منطقه زمانی"
+
+msgid "Current Local Time"
+msgstr "زمان محلی فعلی"
+
+msgid "Locale Code"
+msgstr "کد محلی"
+
+msgid "Text Direction"
+msgstr "جهت متن"
+
+msgid "Full Date"
+msgstr "Full Date"
+
+msgid "Short Date"
+msgstr "Short Date"
+
+msgid "Time"
+msgstr "Time"
+
+msgid "First Day of Week"
+msgstr "First Day of Week"
+
+msgid "Month Names"
+msgstr "Month Names"
+
+msgid "Day Names"
+msgstr "Day Names"
+
+msgid "Calendar Systems"
+msgstr "Calendar Systems"
+
+msgid "Pick a date"
+msgstr "Pick a date"
+
+msgid "Large Number"
+msgstr "Large Number"
+
+msgid "Currency"
+msgstr "Currency"
+
+msgid "Percentage"
+msgstr "Percentage"
+
+msgid "Decimal Separator"
+msgstr "Decimal Separator"
+
+msgid "Thousands Separator"
+msgstr "Thousands Separator"
+
+msgid "Currency Symbol"
+msgstr "Currency Symbol"
+
+msgid "Numeral System"
+msgstr "Numeral System"
+
+msgid "Western Arabic"
+msgstr "Western Arabic"
+
+msgid "Arabic-Indic"
+msgstr "Arabic-Indic"
+
+msgid "Unit Differences"
+msgstr "Unit Differences"
+
+msgid "Temperature"
+msgstr "Temperature"
+
+msgid "Distance"
+msgstr "Distance"
+
+msgid "Weight"
+msgstr "Weight"
+
+msgid "Paper Size"
+msgstr "Paper Size"
+
+msgid "Voltage"
+msgstr "Voltage"
+
+msgid "Plug Type"
+msgstr "Plug Type"
+
+msgid "Driving Side"
+msgstr "Driving Side"
+
+msgid "Greeting"
+msgstr "Greeting"
+
+msgid "Formal Greeting"
+msgstr "Formal Greeting"
+
+msgid "Yes"
+msgstr "Yes"
+
+msgid "No"
+msgstr "No"
+
+msgid "Name Order"
+msgstr "Name Order"
+
+msgid "Address Format"
+msgstr "Address Format"
+
+msgid "Phone Format"
+msgstr "Phone Format"
+
+msgid "Working Days"
+msgstr "Working Days"
+
+msgid "Weekend"
+msgstr "Weekend"
+
+msgid "Notes"
+msgstr "Notes"
+
+msgid "Symbols & Taboos"
+msgstr "Symbols & Taboos"
+
+msgid "Color Meanings"
+msgstr "Color Meanings"
+
+msgid "Selected Country"
+msgstr "Selected Country"
+
+msgid "Selected Language"
+msgstr "Selected Language"
+
+msgid "Your Country"
+msgstr "Your Country"
+
+msgid "Computed Hash"
+msgstr "Computed Hash"
+
+msgid "Verify Integrity"
+msgstr "Verify Integrity"
+
+msgid "Compare Files"
+msgstr "Compare Files"
+
+msgid "Valid"
+msgstr "Valid"
+
+msgid "Invalid"
+msgstr "Invalid"
+
+msgid "Home"
+msgstr "خانه"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Submit"
+msgstr "ارسال"
+
+msgid "Cancel"
+msgstr "لغو"
+
+msgid "Loading..."
+msgstr "در حال بارگذاری..."
+
+msgid "Error occurred"
+msgstr "خطایی رخ داد"
+
+msgid "Welcome"
+msgstr "خوش آمدید"
+
+msgid "Search"
+msgstr "جستجو"
+
+msgid "Profile"
+msgstr "نمایه"
+
+msgid "Logout"
+msgstr "خروج"
+
+msgid "Save changes"
+msgstr "ذخیره تغییرات"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Confirm"
+msgstr "تأیید"
+
+msgid "Date"
+msgstr "تاریخ"
+
+msgid "Price"
+msgstr "قیمت"
+
+msgid "Try it yourself"
+msgstr "خودتان امتحان کنید"
+
+msgid "English text"
+msgstr "متن انگلیسی"
+
+msgid "Translated text"
+msgstr "متن ترجمه‌شده"
+
+msgid "No translation found for this exact sentence. Gettext returns the original text."
+msgstr "برای این جمله دقیق ترجمه‌ای پیدا نشد. gettext متن اصلی را برمی‌گرداند."
+
+msgid "Show .po file structure"
+msgstr "نمایش ساختار فایل .po"

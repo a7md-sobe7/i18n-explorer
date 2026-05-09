@@ -1,0 +1,251 @@
+# ja translations
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+
+msgid "i18n & l10n Country Explorer"
+msgstr "i18n・l10n 国別エクスプローラー"
+
+msgid "Country Selector & Overview"
+msgstr "国の選択と概要"
+
+msgid "Date, Time & Calendar"
+msgstr "日付・時刻・カレンダー"
+
+msgid "Numbers, Currency & Units"
+msgstr "数字・通貨・単位"
+
+msgid "Cultural Differences"
+msgstr "文化の違い"
+
+msgid "Translation Demo"
+msgstr "翻訳デモ"
+
+msgid "Select a country"
+msgstr "国を選択"
+
+msgid "Locale Card"
+msgstr "Locale Card"
+
+msgid "Country"
+msgstr "国"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "Script"
+msgstr "文字体系"
+
+msgid "Direction"
+msgstr "方向"
+
+msgid "Calendar"
+msgstr "カレンダー"
+
+msgid "Timezone"
+msgstr "タイムゾーン"
+
+msgid "Current Local Time"
+msgstr "現在の現地時刻"
+
+msgid "Locale Code"
+msgstr "ロケールコード"
+
+msgid "Text Direction"
+msgstr "文字方向"
+
+msgid "Full Date"
+msgstr "完全な日付"
+
+msgid "Short Date"
+msgstr "短い日付"
+
+msgid "Time"
+msgstr "時刻"
+
+msgid "First Day of Week"
+msgstr "週の最初の日"
+
+msgid "Month Names"
+msgstr "月の名前"
+
+msgid "Day Names"
+msgstr "曜日名"
+
+msgid "Calendar Systems"
+msgstr "暦システム"
+
+msgid "Pick a date"
+msgstr "日付を選択"
+
+msgid "Large Number"
+msgstr "大きな数"
+
+msgid "Currency"
+msgstr "通貨"
+
+msgid "Percentage"
+msgstr "パーセント"
+
+msgid "Decimal Separator"
+msgstr "小数区切り"
+
+msgid "Thousands Separator"
+msgstr "桁区切り"
+
+msgid "Currency Symbol"
+msgstr "通貨記号"
+
+msgid "Numeral System"
+msgstr "数字体系"
+
+msgid "Western Arabic"
+msgstr "Western Arabic"
+
+msgid "Arabic-Indic"
+msgstr "Arabic-Indic"
+
+msgid "Unit Differences"
+msgstr "単位の違い"
+
+msgid "Temperature"
+msgstr "温度"
+
+msgid "Distance"
+msgstr "距離"
+
+msgid "Weight"
+msgstr "重さ"
+
+msgid "Paper Size"
+msgstr "用紙サイズ"
+
+msgid "Voltage"
+msgstr "電圧"
+
+msgid "Plug Type"
+msgstr "プラグタイプ"
+
+msgid "Driving Side"
+msgstr "通行側"
+
+msgid "Greeting"
+msgstr "挨拶"
+
+msgid "Formal Greeting"
+msgstr "正式な挨拶"
+
+msgid "Yes"
+msgstr "はい"
+
+msgid "No"
+msgstr "いいえ"
+
+msgid "Name Order"
+msgstr "名前の順序"
+
+msgid "Address Format"
+msgstr "住所形式"
+
+msgid "Phone Format"
+msgstr "電話番号形式"
+
+msgid "Working Days"
+msgstr "営業日"
+
+msgid "Weekend"
+msgstr "週末"
+
+msgid "Notes"
+msgstr "メモ"
+
+msgid "Symbols & Taboos"
+msgstr "記号とタブー"
+
+msgid "Color Meanings"
+msgstr "色の意味"
+
+msgid "Selected Country"
+msgstr "選択した国"
+
+msgid "Selected Language"
+msgstr "選択した言語"
+
+msgid "Your Country"
+msgstr "あなたの国"
+
+msgid "Computed Hash"
+msgstr "Computed Hash"
+
+msgid "Verify Integrity"
+msgstr "Verify Integrity"
+
+msgid "Compare Files"
+msgstr "Compare Files"
+
+msgid "Valid"
+msgstr "Valid"
+
+msgid "Invalid"
+msgstr "Invalid"
+
+msgid "Home"
+msgstr "ホーム"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Submit"
+msgstr "送信"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Loading..."
+msgstr "読み込み中..."
+
+msgid "Error occurred"
+msgstr "エラーが発生しました"
+
+msgid "Welcome"
+msgstr "ようこそ"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Profile"
+msgstr "プロフィール"
+
+msgid "Logout"
+msgstr "ログアウト"
+
+msgid "Save changes"
+msgstr "変更を保存"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Confirm"
+msgstr "確認"
+
+msgid "Date"
+msgstr "日付"
+
+msgid "Price"
+msgstr "価格"
+
+msgid "Try it yourself"
+msgstr "自分で試す"
+
+msgid "English text"
+msgstr "英語のテキスト"
+
+msgid "Translated text"
+msgstr "翻訳されたテキスト"
+
+msgid "No translation found for this exact sentence. Gettext returns the original text."
+msgstr "No translation found for this exact sentence. Gettext returns the original text."
+
+msgid "Show .po file structure"
+msgstr ".poファイル構造を表示"

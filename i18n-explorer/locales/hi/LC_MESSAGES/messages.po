@@ -1,0 +1,251 @@
+# hi translations
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+
+msgid "i18n & l10n Country Explorer"
+msgstr "i18n और l10n देश एक्सप्लोरर"
+
+msgid "Country Selector & Overview"
+msgstr "देश चयन और अवलोकन"
+
+msgid "Date, Time & Calendar"
+msgstr "दिनांक, समय और कैलेंडर"
+
+msgid "Numbers, Currency & Units"
+msgstr "संख्याएँ, मुद्रा और इकाइयाँ"
+
+msgid "Cultural Differences"
+msgstr "सांस्कृतिक अंतर"
+
+msgid "Translation Demo"
+msgstr "अनुवाद डेमो"
+
+msgid "Select a country"
+msgstr "देश चुनें"
+
+msgid "Locale Card"
+msgstr "Locale Card"
+
+msgid "Country"
+msgstr "देश"
+
+msgid "Language"
+msgstr "भाषा"
+
+msgid "Script"
+msgstr "लिपि"
+
+msgid "Direction"
+msgstr "दिशा"
+
+msgid "Calendar"
+msgstr "कैलेंडर"
+
+msgid "Timezone"
+msgstr "समय क्षेत्र"
+
+msgid "Current Local Time"
+msgstr "वर्तमान स्थानीय समय"
+
+msgid "Locale Code"
+msgstr "लोकेल कोड"
+
+msgid "Text Direction"
+msgstr "Text Direction"
+
+msgid "Full Date"
+msgstr "Full Date"
+
+msgid "Short Date"
+msgstr "Short Date"
+
+msgid "Time"
+msgstr "Time"
+
+msgid "First Day of Week"
+msgstr "First Day of Week"
+
+msgid "Month Names"
+msgstr "Month Names"
+
+msgid "Day Names"
+msgstr "Day Names"
+
+msgid "Calendar Systems"
+msgstr "Calendar Systems"
+
+msgid "Pick a date"
+msgstr "Pick a date"
+
+msgid "Large Number"
+msgstr "Large Number"
+
+msgid "Currency"
+msgstr "Currency"
+
+msgid "Percentage"
+msgstr "Percentage"
+
+msgid "Decimal Separator"
+msgstr "Decimal Separator"
+
+msgid "Thousands Separator"
+msgstr "Thousands Separator"
+
+msgid "Currency Symbol"
+msgstr "Currency Symbol"
+
+msgid "Numeral System"
+msgstr "Numeral System"
+
+msgid "Western Arabic"
+msgstr "Western Arabic"
+
+msgid "Arabic-Indic"
+msgstr "Arabic-Indic"
+
+msgid "Unit Differences"
+msgstr "Unit Differences"
+
+msgid "Temperature"
+msgstr "Temperature"
+
+msgid "Distance"
+msgstr "Distance"
+
+msgid "Weight"
+msgstr "Weight"
+
+msgid "Paper Size"
+msgstr "Paper Size"
+
+msgid "Voltage"
+msgstr "Voltage"
+
+msgid "Plug Type"
+msgstr "Plug Type"
+
+msgid "Driving Side"
+msgstr "Driving Side"
+
+msgid "Greeting"
+msgstr "Greeting"
+
+msgid "Formal Greeting"
+msgstr "Formal Greeting"
+
+msgid "Yes"
+msgstr "Yes"
+
+msgid "No"
+msgstr "No"
+
+msgid "Name Order"
+msgstr "Name Order"
+
+msgid "Address Format"
+msgstr "Address Format"
+
+msgid "Phone Format"
+msgstr "Phone Format"
+
+msgid "Working Days"
+msgstr "Working Days"
+
+msgid "Weekend"
+msgstr "Weekend"
+
+msgid "Notes"
+msgstr "Notes"
+
+msgid "Symbols & Taboos"
+msgstr "Symbols & Taboos"
+
+msgid "Color Meanings"
+msgstr "Color Meanings"
+
+msgid "Selected Country"
+msgstr "Selected Country"
+
+msgid "Selected Language"
+msgstr "Selected Language"
+
+msgid "Your Country"
+msgstr "Your Country"
+
+msgid "Computed Hash"
+msgstr "Computed Hash"
+
+msgid "Verify Integrity"
+msgstr "Verify Integrity"
+
+msgid "Compare Files"
+msgstr "Compare Files"
+
+msgid "Valid"
+msgstr "Valid"
+
+msgid "Invalid"
+msgstr "Invalid"
+
+msgid "Home"
+msgstr "होम"
+
+msgid "Settings"
+msgstr "सेटिंग्स"
+
+msgid "Submit"
+msgstr "जमा करें"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Loading..."
+msgstr "लोड हो रहा है..."
+
+msgid "Error occurred"
+msgstr "त्रुटि हुई"
+
+msgid "Welcome"
+msgstr "स्वागत है"
+
+msgid "Search"
+msgstr "खोज"
+
+msgid "Profile"
+msgstr "प्रोफ़ाइल"
+
+msgid "Logout"
+msgstr "लॉगआउट"
+
+msgid "Save changes"
+msgstr "बदलाव सहेजें"
+
+msgid "Delete"
+msgstr "हटाएँ"
+
+msgid "Confirm"
+msgstr "पुष्टि करें"
+
+msgid "Date"
+msgstr "तारीख"
+
+msgid "Price"
+msgstr "कीमत"
+
+msgid "Try it yourself"
+msgstr "स्वयं प्रयास करें"
+
+msgid "English text"
+msgstr "अंग्रेज़ी पाठ"
+
+msgid "Translated text"
+msgstr "अनूदित पाठ"
+
+msgid "No translation found for this exact sentence. Gettext returns the original text."
+msgstr "No translation found for this exact sentence. Gettext returns the original text."
+
+msgid "Show .po file structure"
+msgstr "Show .po file structure"

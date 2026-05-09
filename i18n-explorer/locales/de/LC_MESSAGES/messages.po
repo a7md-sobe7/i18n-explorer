@@ -1,0 +1,251 @@
+# de translations
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+
+msgid "i18n & l10n Country Explorer"
+msgstr "i18n- und l10n-Länder-Explorer"
+
+msgid "Country Selector & Overview"
+msgstr "Länderauswahl und Überblick"
+
+msgid "Date, Time & Calendar"
+msgstr "Datum, Uhrzeit und Kalender"
+
+msgid "Numbers, Currency & Units"
+msgstr "Zahlen, Währung und Einheiten"
+
+msgid "Cultural Differences"
+msgstr "Kulturelle Unterschiede"
+
+msgid "Translation Demo"
+msgstr "Übersetzungsdemo"
+
+msgid "Select a country"
+msgstr "Land auswählen"
+
+msgid "Locale Card"
+msgstr "Locale Card"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "Script"
+msgstr "Schrift"
+
+msgid "Direction"
+msgstr "Richtung"
+
+msgid "Calendar"
+msgstr "Kalender"
+
+msgid "Timezone"
+msgstr "Zeitzone"
+
+msgid "Current Local Time"
+msgstr "Aktuelle Ortszeit"
+
+msgid "Locale Code"
+msgstr "Locale-Code"
+
+msgid "Text Direction"
+msgstr "Textrichtung"
+
+msgid "Full Date"
+msgstr "Vollständiges Datum"
+
+msgid "Short Date"
+msgstr "Kurzes Datum"
+
+msgid "Time"
+msgstr "Zeit"
+
+msgid "First Day of Week"
+msgstr "Erster Wochentag"
+
+msgid "Month Names"
+msgstr "Monatsnamen"
+
+msgid "Day Names"
+msgstr "Tagesnamen"
+
+msgid "Calendar Systems"
+msgstr "Kalendersysteme"
+
+msgid "Pick a date"
+msgstr "Datum wählen"
+
+msgid "Large Number"
+msgstr "Große Zahl"
+
+msgid "Currency"
+msgstr "Währung"
+
+msgid "Percentage"
+msgstr "Prozentsatz"
+
+msgid "Decimal Separator"
+msgstr "Dezimaltrennzeichen"
+
+msgid "Thousands Separator"
+msgstr "Tausendertrennzeichen"
+
+msgid "Currency Symbol"
+msgstr "Währungssymbol"
+
+msgid "Numeral System"
+msgstr "Zahlensystem"
+
+msgid "Western Arabic"
+msgstr "Western Arabic"
+
+msgid "Arabic-Indic"
+msgstr "Arabic-Indic"
+
+msgid "Unit Differences"
+msgstr "Einheitenunterschiede"
+
+msgid "Temperature"
+msgstr "Temperatur"
+
+msgid "Distance"
+msgstr "Entfernung"
+
+msgid "Weight"
+msgstr "Gewicht"
+
+msgid "Paper Size"
+msgstr "Papierformat"
+
+msgid "Voltage"
+msgstr "Spannung"
+
+msgid "Plug Type"
+msgstr "Steckertyp"
+
+msgid "Driving Side"
+msgstr "Fahrseite"
+
+msgid "Greeting"
+msgstr "Begrüßung"
+
+msgid "Formal Greeting"
+msgstr "Formelle Begrüßung"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "No"
+msgstr "Nein"
+
+msgid "Name Order"
+msgstr "Namensreihenfolge"
+
+msgid "Address Format"
+msgstr "Adressformat"
+
+msgid "Phone Format"
+msgstr "Telefonformat"
+
+msgid "Working Days"
+msgstr "Arbeitstage"
+
+msgid "Weekend"
+msgstr "Wochenende"
+
+msgid "Notes"
+msgstr "Notizen"
+
+msgid "Symbols & Taboos"
+msgstr "Symbole und Tabus"
+
+msgid "Color Meanings"
+msgstr "Farbbedeutungen"
+
+msgid "Selected Country"
+msgstr "Ausgewähltes Land"
+
+msgid "Selected Language"
+msgstr "Ausgewählte Sprache"
+
+msgid "Your Country"
+msgstr "Ihr Land"
+
+msgid "Computed Hash"
+msgstr "Computed Hash"
+
+msgid "Verify Integrity"
+msgstr "Verify Integrity"
+
+msgid "Compare Files"
+msgstr "Compare Files"
+
+msgid "Valid"
+msgstr "Valid"
+
+msgid "Invalid"
+msgstr "Invalid"
+
+msgid "Home"
+msgstr "Startseite"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Submit"
+msgstr "Senden"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Loading..."
+msgstr "Wird geladen..."
+
+msgid "Error occurred"
+msgstr "Ein Fehler ist aufgetreten"
+
+msgid "Welcome"
+msgstr "Willkommen"
+
+msgid "Search"
+msgstr "Suchen"
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "Logout"
+msgstr "Abmelden"
+
+msgid "Save changes"
+msgstr "Änderungen speichern"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Confirm"
+msgstr "Bestätigen"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Price"
+msgstr "Preis"
+
+msgid "Try it yourself"
+msgstr "Probieren Sie es aus"
+
+msgid "English text"
+msgstr "Englischer Text"
+
+msgid "Translated text"
+msgstr "Übersetzter Text"
+
+msgid "No translation found for this exact sentence. Gettext returns the original text."
+msgstr "No translation found for this exact sentence. Gettext returns the original text."
+
+msgid "Show .po file structure"
+msgstr ".po-Dateistruktur anzeigen"
